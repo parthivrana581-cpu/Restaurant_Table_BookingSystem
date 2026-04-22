@@ -1,0 +1,25 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<h2>Available Tables</h2>
+
+<div style="display:flex; flex-wrap:wrap;">
+
+    {% for table in tables %}
+
+        <div class="card">
+
+            <h3>Table {{ table.table_number }}</h3>
+
+            <p>Capacity: {{ table.seating_capacity }}</p>
+
+            <a href="/book/">Book Now</a>
+
+        </div>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

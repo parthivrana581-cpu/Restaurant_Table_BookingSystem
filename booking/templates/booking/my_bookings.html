@@ -1,0 +1,23 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<h2>My Bookings</h2>
+
+{% for booking in bookings %}
+
+<div class="card">
+
+    <h3>{{ booking.table }}</h3>
+
+    <p>Date: {{ booking.booking_date }}</p>
+
+    <p>Time: {{ booking.booking_time }}</p>
+
+    <p>Status: {{ booking.status }}</p>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

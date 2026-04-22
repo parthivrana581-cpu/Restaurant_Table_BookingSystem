@@ -1,0 +1,41 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<h2>Admin Dashboard</h2>
+
+<h3>Reservations</h3>
+
+{% for reservation in reservations %}
+
+<div class="card">
+
+    <p>{{ reservation.customer.username }}</p>
+
+    <p>{{ reservation.table }}</p>
+
+    <p>{{ reservation.booking_date }}</p>
+
+    <p>{{ reservation.booking_time }}</p>
+
+</div>
+
+{% endfor %}
+
+<h3>Customer Feedback</h3>
+
+{% for feedback in feedbacks %}
+
+<div class="card">
+
+    <p>{{ feedback.customer.username }}</p>
+
+    <p>Rating: {{ feedback.rating }}</p>
+
+    <p>{{ feedback.review }}</p>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

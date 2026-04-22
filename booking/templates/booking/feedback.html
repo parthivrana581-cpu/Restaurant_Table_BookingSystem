@@ -1,0 +1,19 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<h2>Give Feedback</h2>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+{% endblock %}
